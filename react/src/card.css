@@ -1,0 +1,113 @@
+
+.card {
+  background-color: white;
+  width: 330px;
+  height: 400px;
+  border-radius: 25px;
+  margin: 20px;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.top {
+  margin-top: 5px;
+  padding-right: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.top img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  border-radius: 50%;
+  border: 1px solid #ddd;
+  /* padding: 5px; */
+}
+
+.top button {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  margin-top: -20px;
+  padding: 5px 7px;
+  background-color: white;
+  border: 2px solid #e5e5e5;
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.top button:hover {
+  background-color: #f8f8f8;
+}
+
+.card {
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  border-top: 2px solid #eee;
+  padding-top: 20px;
+}
+
+.salary h2 {
+  font-size: 25px;
+}
+
+.salary p {
+  font-size: 12px;
+  margin-top: 5px;
+  color: gray;
+}
+
+.bottom button {
+  all: unset;
+
+  background-color: #111;
+  color: white;
+
+  padding: 10px 16px;
+  border-radius: 10px;
+
+  cursor: pointer;
+}
+
+.center h2 {
+  font-size: 38px;
+  line-height: 1.1;
+  margin-top: 10px;
+}
+
+.center span {
+  color: #999;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.center .tags {
+  display: flex;
+  gap: 8px;
+  margin-top: 15px;
+}
+
+.center .tags h4 {
+  background-color: #f3f3f3;
+  padding: 8px 12px;
+  font-size: 12px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.center h4 {
+  font-size: 16px;
+  font-weight: 700;
+}
